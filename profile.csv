@@ -1,0 +1,6 @@
+,sessions_per_day,avg_kwh,avg_dur,peak_share,utilisation_pct,stations
+High-demand,3.91,11.0,3.0,0.33,48.91,14
+Upper-medium,3.87,28.64,2.99,0.33,48.29,11
+Medium-demand,2.75,20.84,2.97,0.31,33.96,9
+Low-demand,2.71,13.01,2.95,0.35,33.28,13
+Very-low-demand,2.61,23.97,3.04,0.33,33.15,13
